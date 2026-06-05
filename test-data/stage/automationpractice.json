@@ -1,0 +1,20 @@
+{
+
+    "editboxTestData": {
+        "name": "MyName",
+        "email": "MyEmaail@email.com",
+        "phone": "1234567890"
+    },
+
+    "paramsTestData": {
+        "name1": "MyName1",
+        "name2": "MyName2",
+        "name3": "MyName3"
+    },
+	
+	"MyTestData": {
+        "name": "MyNameStage",
+        "email": "MyEmaailStage@email.com",
+        "phone": "1234567890"
+    }
+}
